@@ -1,0 +1,1 @@
+@jnxplus/nx-boot-gradle
